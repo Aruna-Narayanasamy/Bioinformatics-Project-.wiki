@@ -1,4 +1,3 @@
- # Introduction # 
          > *Colon cancer (colorectal cancer)* is one of the most common and deadly cancers worldwide. It develops when abnormal cells in the colon or rectum grow uncontrollably and forming a tumor that can spread to other organs.
 
          > Even though several treatments exist many patients face challenges like drug resistance, low drug response, and severe side effects. This highlights the urgent need for new and more effective drug options.
